@@ -1,0 +1,13 @@
+# TouchDesigner
+*.toe.bak
+*.toe.dir/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Projects folder - personal TD files
+projects/*.toe
+projects/*.toe.bak
